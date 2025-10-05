@@ -1,0 +1,21 @@
+# Node modules
+node_modules/
+
+# Environment files
+.env
+.env.local
+
+# Uploaded files
+uploads/
+
+# Logs
+*.log
+
+# OS / IDE junk
+.DS_Store
+.vscode/
+*.swp
+
+# Build outputs (if added later)
+dist/
+build/
